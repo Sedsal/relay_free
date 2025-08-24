@@ -1,0 +1,33 @@
+
+# Node dependencies
+node_modules/
+node_modules
+
+# Dotenv environment files
+.env
+
+# Hardhat files
+/cache
+/artifacts
+
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# TypeChain files
+/typechain
+/typechain-types
+
+# solidity-coverage files
+/coverage
+/coverage.json
+
+# Hardhat Ignition default folder for deployments against a local node
+ignition/deployments/chain-31337
+
+
+# VSCode settings
+.vscode/
